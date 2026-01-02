@@ -1,0 +1,90 @@
+/* ------------------------------------
+   Sidebar Wrapper
+------------------------------------ */
+.sidebar-wrapper {
+  width: 320px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ------------------------------------
+   Sidebar Title
+------------------------------------ */
+.sidebar-title {
+  color: #d9534f;
+  font-size: 14px;
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+/* ------------------------------------
+   Card Container
+------------------------------------ */
+.sidebar-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ------------------------------------
+   Role Item
+------------------------------------ */
+.role-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: #f7f9fc;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.role-item:hover {
+  background: #eef2f7;
+}
+
+/* Active Role */
+.role-item.active {
+  background: #eda34c;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(237, 163, 76, 0.45);
+}
+
+/* ------------------------------------
+   Role Content
+------------------------------------ */
+.role-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Fixed-size icon container */
+.role-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Normalize all PNG icons */
+.role-icon img {
+  object-fit: contain;
+}
+
+.role-text {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* ------------------------------------
+   Arrow Icon
+------------------------------------ */
+.role-arrow {
+  font-size: 14px;
+}
